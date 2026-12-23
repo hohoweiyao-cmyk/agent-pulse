@@ -11,7 +11,7 @@
 [![macOS 13+](https://img.shields.io/badge/macOS-13.0%2B-000000?logo=apple&logoColor=white)](https://www.apple.com/macos/)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](https://swift.org/)
 [![Python 3.9+ stdlib](https://img.shields.io/badge/Python-3.9%2B%20stdlib%20only-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E.svg)](LICENSE)
+[![License: MIT No Claude](https://img.shields.io/badge/License-MIT%20No%20Claude-22C55E.svg)](LICENSE)
 
 </div>
 
@@ -249,4 +249,4 @@ Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the complete algorithm bre
 ## Acknowledgements & License
 
 - UI card granularity, two-level model breakdown, activity heatmap, and project trail concepts are inspired by the open-source MIT project [cclank/tokei](https://github.com/cclank/tokei).
-- Released under the [MIT License](LICENSE).
+- Released under the [MIT No Claude License (MITNC-1.0)](LICENSE).
