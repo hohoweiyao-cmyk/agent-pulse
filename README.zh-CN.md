@@ -11,7 +11,7 @@
 [![macOS 13+](https://img.shields.io/badge/macOS-13.0%2B-000000?logo=apple&logoColor=white)](https://www.apple.com/macos/)
 [![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white)](https://swift.org/)
 [![Python 3.9+ 零外部依赖](https://img.shields.io/badge/Python-3.9%2B%20%E9%9B%B6%E4%BE%9D%E8%B5%96-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E.svg)](LICENSE)
+[![License: MIT No Claude](https://img.shields.io/badge/License-MIT%20No%20Claude-22C55E.svg)](LICENSE)
 
 </div>
 
@@ -246,4 +246,4 @@ agent-pulse/
 ## 致谢与开源协议
 
 - 卡片式细分指标、两级模型展开、活跃热力图与按项目追踪等展示设计灵感借鉴自 MIT 开源项目 [cclank/tokei](https://github.com/cclank/tokei)。
-- 本项目基于 [MIT License](LICENSE) 开源。
+- 本项目基于 [MIT No Claude License（MITNC-1.0）](LICENSE) 开源。
